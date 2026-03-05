@@ -36,11 +36,5 @@ python analyze_jobs.py
 python -m streamlit run dashboard.py
 ```
 
-## 🔮 Future Improvements
-- Connect to real job APIs for live data
-- Schedule daily runs with Airflow
-- Deploy to Streamlit Cloud
-
-
 ## 📄 License
 MIT License
